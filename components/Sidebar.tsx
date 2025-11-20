@@ -53,6 +53,7 @@ const Sidebar: React.FC<SidebarProps> = ({ currentPage, setCurrentPage, currentU
         'Produtos': <ProductsIcon className="w-6 h-6" />,
         'Fornecedores': <SuppliersIcon className="w-6 h-6" />,
         'Configuração': <SettingsIcon className="w-6 h-6" />,
+        'Perfil': <UsersIcon className="w-6 h-6" />,
     };
 
     const handleNavigation = (page: Page) => {

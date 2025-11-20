@@ -4,7 +4,7 @@ export enum UserRole {
     Commercial = 'Commercial',
 }
 
-export type Page = 'Dashboard' | 'Clientes' | 'Usuários' | 'Produtos' | 'Fornecedores' | 'Configuração';
+export type Page = 'Dashboard' | 'Clientes' | 'Usuários' | 'Produtos' | 'Fornecedores' | 'Configuração' | 'Perfil';
 
 export interface Client {
     id: number;
@@ -25,7 +25,7 @@ export interface Client {
     docsReady: boolean;
     registeredDate: string;
     value: number;
-    productId?: number;
+    productIds: number[];
 }
 
 export interface User {
